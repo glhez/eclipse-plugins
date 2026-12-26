@@ -5,7 +5,7 @@
   <parent>
     <groupId>com.github.glhez.parent</groupId>
     <artifactId>java-25</artifactId>
-    <version>131</version>
+    <version>132</version>
     <relativePath/>
   </parent>
 
@@ -37,13 +37,13 @@
     </repository>
 
     <repository>
-      <id>eclipse.org-2026-09</id>
-      <url>https://download.eclipse.org/releases/2026-09</url>
+      <id>eclipse.org-2026-12</id>
+      <url>https://download.eclipse.org/releases/2026-12</url>
       <layout>p2</layout>
     </repository>
     <repository>
-      <id>eclipse.org-updates-4.41</id>
-      <url>https://download.eclipse.org/eclipse/updates/4.41</url>
+      <id>eclipse.org-updates-4.42</id>
+      <url>https://download.eclipse.org/eclipse/updates/4.42</url>
       <layout>p2</layout>
     </repository>
     <!-- <repository>
