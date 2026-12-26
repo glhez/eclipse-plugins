@@ -1,6 +1,6 @@
 target "glhez Eclipse Plugins TPD" with requirements, source, configurePhase
 
-location "https://download.eclipse.org/releases/2026-09" {
+location "https://download.eclipse.org/releases/2026-12" {
   org.eclipse.jdt.feature.group lazy
   org.eclipse.search lazy
   org.eclipse.debug.ui lazy
