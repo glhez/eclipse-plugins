@@ -1,7 +1,7 @@
 name: Java CI and Publish with Maven
 on:
   push:
-    branches: [ master ]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
@@ -30,11 +30,11 @@ jobs:
         QUALIFIER="$(git show -s --format=%cd --date=format:%Y%m%d%H%M HEAD)"
         ./mvnw -B verify -DperformRelease=true -DforceContextQualifier="$QUALIFIER" -DsignGpg
     - name: Copy site index
-      if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
       run: |
         cp -v site/index.md com.github.glhez.eclipse.releng.updatesite/target/repository
     - name: Deploy to GitHub Pages
-      if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
       uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
       with:
         branch: gh-pages

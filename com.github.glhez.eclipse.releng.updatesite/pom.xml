@@ -27,10 +27,6 @@
           <plugin>
             <groupId>org.eclipse.tycho</groupId>
             <artifactId>tycho-gpg-plugin</artifactId>
-            <configuration>
-              <signer>gpg</signer>
-              <bestPractices>true</bestPractices>
-            </configuration>
             <executions>
               <execution>
                 <goals>

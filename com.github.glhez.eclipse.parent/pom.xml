@@ -125,6 +125,7 @@
           <version>${dep.tycho.version}</version>
           <configuration>
             <bestPractices>true</bestPractices>
+            <skipIfJarsigned>false</skipIfJarsigned>
           </configuration>
         </plugin>
 
