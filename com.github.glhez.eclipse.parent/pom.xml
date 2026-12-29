@@ -5,7 +5,7 @@
   <parent>
     <groupId>com.github.glhez.parent</groupId>
     <artifactId>java-25</artifactId>
-    <version>132</version>
+    <version>133</version>
     <relativePath/>
   </parent>
 
@@ -22,18 +22,8 @@
 
   <repositories>
     <repository>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>github-glhez-repository-releases</id>
+      <id>glhez-m2-repo-releases</id>
       <url>https://glhez.github.io/maven-repository/releases</url>
-    </repository>
-    <repository>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>github-glhez-repository-snapshots</id>
-      <url>https://glhez.github.io/maven-repository/snapshots</url>
     </repository>
 
     <repository>
@@ -46,27 +36,12 @@
       <url>https://download.eclipse.org/eclipse/updates/4.42</url>
       <layout>p2</layout>
     </repository>
-    <!-- <repository>
-      <id>eclipse-uc.sonarlint.org</id>
-      <url>https://eclipse-uc.sonarlint.org</url>
-      <layout>p2</layout>
-    </repository> -->
   </repositories>
 
   <pluginRepositories>
     <pluginRepository>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>github-glhez-repository-plugin-releases</id>
+      <id>glhez-m2-repo-releases</id>
       <url>https://glhez.github.io/maven-repository/releases</url>
-    </pluginRepository>
-    <pluginRepository>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>github-glhez-repository-plugin-snapshots</id>
-      <url>https://glhez.github.io/maven-repository/snapshots</url>
     </pluginRepository>
   </pluginRepositories>
 
